@@ -163,7 +163,7 @@ function Landing() {
             <section className="py-20 px-6">
                 <div className="max-w-4xl mx-auto bg-slate-900 rounded-3xl p-10 md:p-16 text-center text-white shadow-2xl">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to get started?</h2>
-                    <p className="text-slate-400 mb-8 text-lg">Join thousands of families trusting CareConnect today.</p>
+                    <p className="text-slate-400 mb-8 text-lg">Join thousands of families trusting CareCircle today.</p>
 
                     <ul className="flex flex-col sm:flex-row justify-center gap-6 mb-10 text-sm font-medium text-slate-300">
                         <li className="flex items-center gap-2">
@@ -190,10 +190,10 @@ function Landing() {
             <footer className="bg-white border-t border-slate-100 py-10 text-center">
                 <div className="flex items-center justify-center gap-2 font-bold text-slate-900 mb-4">
                     <Heart className="w-5 h-5 text-blue-600 fill-current" />
-                    CareConnect
+                    CareCircle
                 </div>
                 <p className="text-slate-400 text-sm">
-                    &copy; {new Date().getFullYear()} CareConnect Inc. All rights reserved.
+                    &copy; {new Date().getFullYear()} CareCircle Inc. All rights reserved.
                 </p>
             </footer>
         </div>

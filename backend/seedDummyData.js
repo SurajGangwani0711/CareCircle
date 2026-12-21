@@ -10,7 +10,7 @@ import { Chat } from "./models/chat.model.js";
 
 dotenv.config();
 
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/care_connect_dbCluster0";
+const MONGODB_URI = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/care_circle_dbCluster0";
 
 // User IDs provided from fresh DB insertion
 const user1Id = "69c99f34a88925a322f3dd87"; // harshilmodh77@gmail.com

@@ -19,7 +19,7 @@ const sendEmail = async ({ to, subject, html }) => {
     }
 
     const { data, error } = await resend.emails.send({
-      from: 'Care Connect <onboarding@resend.dev>',
+      from: 'CareCircle <onboarding@resend.dev>',
       to: [to],
       subject: subject,
       html: html,

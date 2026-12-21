@@ -57,7 +57,7 @@ export default function Navbar() {
                 </svg>
               </div>
               <span className="text-lg font-semibold text-slate-900 dark:text-white">
-                CareConnect
+                CareCircle
               </span>
             </Link>
           </div>
