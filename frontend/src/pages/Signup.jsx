@@ -187,7 +187,7 @@ export default function Signup() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                  </svg>
               </div>
-              CareConnect
+              CareCircle
             </div>
           </div>
 
@@ -196,12 +196,12 @@ export default function Signup() {
               Caregiving made <br/> <span className="text-blue-200">Simple & Collaborative.</span>
             </h2>
             <p className="text-lg text-blue-100/90 leading-relaxed">
-              Join thousands of families using CareConnect to coordinate support, manage tasks, and stay connected with their loved ones.
+              Join thousands of families using CareCircle to coordinate support, manage tasks, and stay connected with their loved ones.
             </p>
           </div>
 
           <div className="relative z-10 text-sm text-blue-200/60">
-            © 2025 CareConnect Inc.
+            © 2025 CareCircle Inc.
           </div>
         </div>
 

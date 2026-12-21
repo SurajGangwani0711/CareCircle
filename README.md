@@ -1,4 +1,4 @@
-# CareConnect
+# CareCircle
 
 **One shared workspace where families, caregivers and the person receiving care coordinate tasks,
 medications, vitals, documents and chat, in real time.**
@@ -18,7 +18,7 @@ medications, vitals, documents and chat, in real time.**
 
 ## Contents
 
-- [Why CareConnect](#why-careconnect)
+- [Why CareCircle](#why-carecircle)
 - [Features](#features)
 - [Architecture](#architecture)
 - [Roles and permissions](#roles-and-permissions)
@@ -33,10 +33,10 @@ medications, vitals, documents and chat, in real time.**
 - [Tech stack](#tech-stack)
 - [Known limitations and roadmap](#known-limitations-and-roadmap)
 
-## Why CareConnect
+## Why CareCircle
 
 Caring for a family member usually means a group chat, a paper medication list and nobody sure who
-did what. CareConnect puts the whole circle of care into one family group:
+did what. CareCircle puts the whole circle of care into one family group:
 
 | | |
 |---|---|
@@ -292,8 +292,8 @@ each group they open joins `group:<id>`, so members only receive updates for gro
 ### With Docker
 
 ```bash
-git clone https://github.com/SurajGangwani0711/CareConnect.git
-cd CareConnect
+git clone https://github.com/SurajGangwani0711/CareCircle.git
+cd CareCircle
 cp backend/.env.example backend/.env       # fill in secrets
 cp frontend/.env.example frontend/.env     # Firebase web config
 docker compose up --build

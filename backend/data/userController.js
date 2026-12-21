@@ -143,10 +143,10 @@ export const createUser = async (
       // Now send email with this link instead of plain password
       const response = await sendMail({
         to: normEmail,
-        subject: "Welcome to Care Connect – Set Your Password",
+        subject: "Welcome to CareCircle – Set Your Password",
         text: `Hello ${firstName},
 
-Your Care Connect account has been created.
+Your CareCircle account has been created.
 
 Please set your password using the secure link below:
 ${resetPasswordLink}
@@ -154,10 +154,10 @@ ${resetPasswordLink}
 If you did not request this, you can ignore this email.
 
 Best regards,
-Care Connect Team`,
+CareCircle Team`,
         html: `
           <p>Hello ${firstName},</p>
-          <p>Your Care Connect account has been successfully created.</p>
+          <p>Your CareCircle account has been successfully created.</p>
           <p>Please set your password using the secure link below:</p>
           <p>
             <a href="${resetPasswordLink}" target="_blank" rel="noopener noreferrer">
@@ -166,7 +166,7 @@ Care Connect Team`,
           </p>
           <p>If the button doesn't work, copy and paste this URL in your browser:</p>
           <p>${resetPasswordLink}</p>
-          <p>Best regards,<br/>Care Connect Team</p>
+          <p>Best regards,<br/>CareCircle Team</p>
         `,
       });
 
@@ -193,8 +193,8 @@ Care Connect Team`,
       await createNotification({
         type: "system",
         recipientId: newUser._id.toString(),
-        title: "Welcome to CareConnect!",
-        message: `Hi ${firstName}, welcome to CareConnect!`,
+        title: "Welcome to CareCircle!",
+        message: `Hi ${firstName}, welcome to CareCircle!`,
         metadata: {},
       });
     } catch (notifErr) {
@@ -829,8 +829,8 @@ export const authenticateUserWithGoogle = async (idToken) => {
       await createNotification({
         type: "system",
         recipientId: user._id.toString(),
-        title: "Welcome to CareConnect!",
-        message: `Hi ${firstName}, welcome to CareConnect!`,
+        title: "Welcome to CareCircle!",
+        message: `Hi ${firstName}, welcome to CareCircle!`,
         metadata: {},
       });
     } catch (notificationError) {

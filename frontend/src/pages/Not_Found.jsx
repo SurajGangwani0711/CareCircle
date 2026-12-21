@@ -39,7 +39,7 @@ const Not_Found = () => {
       </div>
 
       <div className="absolute bottom-8 text-sm text-gray-400">
-        CareConnect Help Center
+        CareCircle Help Center
       </div>
     </div>
   )

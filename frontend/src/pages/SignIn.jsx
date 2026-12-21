@@ -151,7 +151,7 @@ function SignIn() {
                   />
                 </svg>
               </div>
-              CareConnect
+              CareCircle
             </div>
           </div>
 
@@ -166,7 +166,7 @@ function SignIn() {
           </div>
 
           <div className="relative z-10 text-sm text-blue-200/60">
-            © 2025 CareConnect Inc.
+            © 2025 CareCircle Inc.
           </div>
         </div>
 

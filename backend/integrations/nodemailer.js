@@ -66,12 +66,12 @@ export async function sendPanicAlertEmail({ to, alertDetails }) {
         </div>
 
         <p style="font-size: 14px; color: #6b7280; font-style: italic;">
-          This is an automated message from Care Connect. Please verify the safety of the sender.
+          This is an automated message from CareCircle. Please verify the safety of the sender.
         </p>
       </div>
       
       <div style="background-color: #f9fafb; padding: 15px; text-align: center; border-top: 1px solid #e5e7eb;">
-        <a href="http://localhost:5173" style="background-color: #dc2626; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">Open Care Connect</a>
+        <a href="http://localhost:5173" style="background-color: #dc2626; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">Open CareCircle</a>
       </div>
     </div>
   `;

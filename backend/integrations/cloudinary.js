@@ -38,7 +38,7 @@ const url = async (public_Id) => {
 
 export const userImage = async (imagePath) => {
   const results = await cloudinary.uploader.upload(imagePath, {
-    folder: "care_connect", // created a folder in cloudinary that will store all images related to care_connect.
+    folder: "care_circle", // created a folder in cloudinary that will store all images related to care_circle.
   });
   const finalURL = await url(results.public_id);
   console.log(finalURL);
